@@ -1,0 +1,48 @@
+# Logs and databases
+*.log
+backend/medgpt.db
+backend/temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+backend/venv/
+backend/.venv/
+ENV/
+env/
+venv/
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+backend/app/__pycache__/
+backend/app/routers/__pycache__/
+backend/app/services/__pycache__/
+
+# Node dependencies
+frontend/node_modules/
+node_modules/
+
+# Production build directories
+frontend/dist/
+dist/
+
+# Local configuration files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

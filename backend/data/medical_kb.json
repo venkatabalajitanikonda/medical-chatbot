@@ -1,0 +1,655 @@
+[
+  {
+    "id": 1,
+    "name": "Tuberculosis (TB)",
+    "description": "An infectious bacterial disease caused by Mycobacterium tuberculosis, primarily affecting the lungs.",
+    "symptoms": [
+      "chronic cough",
+      "coughing up blood",
+      "chest pain",
+      "fever",
+      "night sweats",
+      "weight loss",
+      "fatigue"
+    ],
+    "medications": [
+      "Isoniazid",
+      "Rifampin",
+      "Ethambutol",
+      "Pyrazinamide"
+    ],
+    "treatments": [
+      "Long-term course of antibiotics",
+      "Rest",
+      "Nutritional support"
+    ],
+    "precautions": [
+      "Wear a mask",
+      "Ensure well-ventilated rooms",
+      "Complete full antibiotic course to prevent drug resistance",
+      "BCG vaccination for children"
+    ],
+    "specialist": "Pulmonologist / Infectious Disease Specialist",
+    "history": "Robert Koch discovered Mycobacterium tuberculosis in 1882, winning the Nobel Prize in Physiology or Medicine in 1905. Albert Calmette and Camille Guérin developed the BCG vaccine in 1921.",
+    "dosage_regimen": "Adult: Isoniazid 300mg QD + Rifampin 600mg QD + Pyrazinamide 1500mg QD + Ethambutol 1200mg QD for 2 months, followed by 4 months of Isoniazid + Rifampin. Pediatric: Isoniazid 10-15mg/kg QD, Rifampin 10-20mg/kg QD.",
+    "contraindications": "Active acute liver disease, history of severe hypersensitivity to rifamycins, drug-induced hepatitis.",
+    "pregnancy_category": "Category C (Preferred regimen still used due to maternal benefit outweighing fetal risks)."
+  },
+  {
+    "id": 2,
+    "name": "Malaria",
+    "description": "A life-threatening disease caused by Plasmodium parasites transmitted through the bites of infected female Anopheles mosquitoes.",
+    "symptoms": [
+      "high fever",
+      "shivering chills",
+      "profuse sweating",
+      "headache",
+      "nausea",
+      "muscle pain",
+      "fatigue"
+    ],
+    "medications": [
+      "Artemisinin-based combination therapies (ACTs)",
+      "Chloroquine",
+      "Primaquine"
+    ],
+    "treatments": [
+      "Antimalarial medication course"
+    ],
+    "precautions": [
+      "Use insecticide-treated bed nets",
+      "Apply insect repellent",
+      "Wear protective clothing",
+      "Eliminate standing water nearby"
+    ],
+    "specialist": "Infectious Disease Specialist / General Physician",
+    "history": "Sir Ronald Ross discovered the malaria parasite transmission by mosquitoes in 1897 while working in Secunderabad, India, receiving the Nobel Prize in 1902. Tu Youyou discovered Artemisinin, winning the Nobel Prize in 2015.",
+    "dosage_regimen": "Adult: Artemether 80mg / Lumefantrine 480mg (4 tablets) orally BID for 3 days (total 6 doses). Chloroquine 1000mg base stat, then 500mg at 6h, 24h, 48h. Pediatric (weight-based): e.g., 5-15kg: 1 tablet BID for 3 days.",
+    "contraindications": "Known QTc interval prolongation, severe hepatic failure, history of cardiac arrhythmia.",
+    "pregnancy_category": "Category C (Artemether/Lumefantrine is avoided in 1st trimester; Chloroquine/Clindamycin are preferred)."
+  },
+  {
+    "id": 3,
+    "name": "Diabetes Mellitus",
+    "description": "A chronic metabolic disease characterized by elevated levels of blood glucose, which leads over time to serious damage to the heart, blood vessels, eyes, kidneys, and nerves.",
+    "symptoms": [
+      "increased thirst",
+      "frequent urination",
+      "extreme hunger",
+      "unexplained weight loss",
+      "blurry vision",
+      "slow-healing sores",
+      "frequent infections"
+    ],
+    "medications": [
+      "Metformin",
+      "Insulin therapy",
+      "Sulfonylureas (Glipizide)",
+      "SGLT2 inhibitors (Empagliflozin)"
+    ],
+    "treatments": [
+      "Blood sugar monitoring",
+      "Healthy diet and regular physical exercise"
+    ],
+    "precautions": [
+      "Monitor glucose levels regularly",
+      "Restrict intake of sugary and processed foods",
+      "Careful foot hygiene",
+      "Regular eye and kidney examinations"
+    ],
+    "specialist": "Endocrinologist",
+    "history": "Frederick Banting and Charles Best discovered insulin in 1921, saving millions of diabetic lives. Banting and John Macleod received the Nobel Prize in 1923.",
+    "dosage_regimen": "Adult: Metformin 500mg PO BID initially, titrate to max 2000mg/day. Insulin Glargine: Start 10 units SC daily at bedtime. Pediatric (Type 2, age > 10): Metformin 500mg QD.",
+    "contraindications": "Severe renal impairment (eGFR < 30 mL/min/1.73m²), acute or chronic metabolic acidosis (including diabetic ketoacidosis).",
+    "pregnancy_category": "Category B (Insulin remains the preferred first-line agent; Metformin is second-line)."
+  },
+  {
+    "id": 4,
+    "name": "Hypertension (High Blood Pressure)",
+    "description": "A common condition in which the long-term force of the blood against your artery walls is high enough that it may eventually cause health problems, such as heart disease.",
+    "symptoms": [
+      "headaches",
+      "shortness of breath",
+      "nosebleeds",
+      "dizziness",
+      "chest pain",
+      "visual changes",
+      "many cases are asymptomatic"
+    ],
+    "medications": [
+      "Lisinopril (ACE inhibitor)",
+      "Amlodipine (Calcium channel blocker)",
+      "Losartan (ARB)",
+      "Metoprolol (Beta-blocker)",
+      "Hydrochlorothiazide (Diuretic)"
+    ],
+    "treatments": [
+      "Sodium restriction",
+      "Regular aerobic exercise",
+      "Weight loss management"
+    ],
+    "precautions": [
+      "Reduce salt intake to under 5g daily",
+      "Avoid smoking and alcohol",
+      "Manage stress",
+      "Check blood pressure regularly"
+    ],
+    "specialist": "Cardiologist / Nephrologist / General Physician",
+    "history": "Stephen Hales first measured blood pressure in an animal in 1733. Scipione Riva-Rocci invented the mercury sphygmomanometer in 1896, which remains the basis for modern cuff measurement.",
+    "dosage_regimen": "Adult: Lisinopril 10mg PO QD, range 10-40mg. Amlodipine 5mg PO QD, range 5-10mg. Pediatric: Lisinopril 0.07mg/kg QD (max 5mg initially).",
+    "contraindications": "History of angioedema (hereditary or ACE-inhibitor induced), pregnancy, bilateral renal artery stenosis.",
+    "pregnancy_category": "Category D (Boxed warning for fetal toxicity: stop immediately upon pregnancy detection)."
+  },
+  {
+    "id": 5,
+    "name": "Asthma",
+    "description": "A condition in which your airways narrow and swell and may produce extra mucus, causing difficulty breathing, coughing, and wheezing.",
+    "symptoms": [
+      "shortness of breath",
+      "chest tightness or pain",
+      "wheezing when exhaling",
+      "trouble sleeping caused by coughing",
+      "coughing fits"
+    ],
+    "medications": [
+      "Albuterol (Salbutamol - quick-relief rescue inhaler)",
+      "Fluticasone (Inhaled corticosteroid)",
+      "Montelukast (Leukotriene modifier)"
+    ],
+    "treatments": [
+      "Avoidance of environmental allergens",
+      "Peak flow monitoring"
+    ],
+    "precautions": [
+      "Identify and avoid asthma triggers (dust, pollen, pet dander, cold air)",
+      "Keep rescue inhaler accessible at all times",
+      "Monitor peak flow"
+    ],
+    "specialist": "Pulmonologist / Allergist / Immunologist",
+    "history": "Hippocrates first named asthma around 400 BC. The modern pressurized metered-dose inhaler (pMDI) was invented by Julius Mason in 1956, revolutionized by the discovery of Albuterol (Salbutamol) in 1968.",
+    "dosage_regimen": "Adult: Albuterol inhaler 2 puffs inhaled q4-6h PRN bronchospasm. Fluticasone propionate 110mcg (1-2 puffs inhaled BID). Pediatric: Albuterol 1-2 puffs q4-6h PRN.",
+    "contraindications": "Hypersensitivity to milk proteins (dry powder inhalers), severe cardiac tachycardia or arrhythmias.",
+    "pregnancy_category": "Category C (Maintaining asthma control is critical; inhaled corticosteroids are safe and recommended)."
+  },
+  {
+    "id": 6,
+    "name": "COVID-19",
+    "description": "An infectious respiratory illness caused by the SARS-CoV-2 coronavirus, which emerged globally in late 2019.",
+    "symptoms": [
+      "fever",
+      "dry cough",
+      "tiredness",
+      "loss of taste or smell",
+      "sore throat",
+      "difficulty breathing",
+      "body aches"
+    ],
+    "medications": [
+      "Paxlovid (Nirmatrelvir/Ritonavir)",
+      "Remdesivir (Antiviral)",
+      "Molnupiravir"
+    ],
+    "treatments": [
+      "Supportive hydration and rest",
+      "Oxygen therapy in severe hospitalized cases"
+    ],
+    "precautions": [
+      "Stay updated on COVID-19 vaccinations",
+      "Practice good hand hygiene",
+      "Maintain social distance",
+      "Wear masks in crowded settings"
+    ],
+    "specialist": "Pulmonologist / Infectious Disease Specialist / General Physician",
+    "history": "Katalin Karikó and Drew Weissman developed the nucleoside-base modifications that enabled the rapid creation of effective mRNA vaccines for COVID-19, receiving the Nobel Prize in 2023.",
+    "dosage_regimen": "Adult: Paxlovid (Nirmatrelvir 300mg + Ritonavir 100mg) orally BID for 5 days. Remdesivir 200mg IV day 1, then 100mg IV QD for 3-5 days. Pediatric (weight > 40kg): Same as adult.",
+    "contraindications": "Severe renal impairment (eGFR < 30 mL/min), severe hepatic impairment, concurrent use of CYP3A-dependent drugs (e.g., amiodarone, simvastatin).",
+    "pregnancy_category": "Category C (Paxlovid recommended if clinical benefits outweigh potential risks)."
+  },
+  {
+    "id": 7,
+    "name": "Appendicitis",
+    "description": "An inflammation of the appendix, a finger-shaped pouch that projects from your colon on the lower right side of your abdomen.",
+    "symptoms": [
+      "sudden pain on the right side of the lower abdomen",
+      "nausea and vomiting",
+      "loss of appetite",
+      "low-grade fever",
+      "abdominal bloating"
+    ],
+    "medications": [
+      "Cefotaxime (Intravenous antibiotic)",
+      "Metronidazole (Antibiotic)"
+    ],
+    "treatments": [
+      "Surgical removal of the appendix (Appendectomy)"
+    ],
+    "precautions": [
+      "Do not take laxatives or apply heat pads (which can cause appendix rupture)",
+      "Seek emergency care immediately for sudden, localized abdominal pain"
+    ],
+    "specialist": "General Surgeon",
+    "history": "Claudius Amyand performed the first recorded successful appendectomy in 1735. Reginald Fitz first correctly identified appendicitis as the cause of right lower quadrant pain and peritonitis in 1886.",
+    "dosage_regimen": "Adult: Cefotaxime 1-2g IV q8h + Metronidazole 500mg IV q8h. Pre-op prophylaxis: Cefoxitin 2g IV single dose. Pediatric: Cefotaxime 100-150mg/kg/day IV divided q8h.",
+    "contraindications": "Known hypersensitivity to cephalosporins, penicillins (cross-sensitivity), or nitroimidazoles.",
+    "pregnancy_category": "Category B (Antibiotics are safe for surgical prophylaxis)."
+  },
+  {
+    "id": 8,
+    "name": "Atopic Dermatitis (Eczema)",
+    "description": "A condition that makes your skin red and itchy. It's common in children but can occur at any age.",
+    "symptoms": [
+      "dry skin",
+      "severe itching",
+      "red to brownish-gray patches",
+      "small raised bumps that leak fluid",
+      "thickened, cracked, scaly skin"
+    ],
+    "medications": [
+      "Hydrocortisone cream (Topical corticosteroid)",
+      "Tacrolimus ointment (Immunomodulator)",
+      "Cetirizine (Antihistamine to relieve itching)"
+    ],
+    "treatments": [
+      "Moisturizing ointments",
+      "Phototherapy in severe cases"
+    ],
+    "precautions": [
+      "Moisturize skin at least twice a day",
+      "Avoid harsh soaps and allergens",
+      "Take shorter, lukewarm baths",
+      "Avoid scratching the skin"
+    ],
+    "specialist": "Dermatologist",
+    "history": "The word eczema comes from the Greek term meaning 'to boil over'. Dermatologists in the mid-20th century isolated the role of immunoglobulin E (IgE) and dry skin barrier dysfunction in eczema pathogenesis.",
+    "dosage_regimen": "Adult: Hydrocortisone 1% cream topically BID. Cetirizine 10mg PO QD at night. Pediatric: Hydrocortisone 0.5-1% topically BID (limit face application).",
+    "contraindications": "Active cutaneous viral infections (herpes simplex, varicella), untreated fungal or bacterial skin lesions.",
+    "pregnancy_category": "Category C (Topical corticosteroids should be used on minimal skin surface area for minimal duration)."
+  },
+  {
+    "id": 9,
+    "name": "Migraine",
+    "description": "A neurological condition that can cause a severe throbbing pain or a pulsing sensation, usually on just one side of the head, often accompanied by sensory sensitivities.",
+    "symptoms": [
+      "throbbing headache",
+      "nausea",
+      "vomiting",
+      "extreme sensitivity to light and sound",
+      "aura (visual disturbances like flashing lights)"
+    ],
+    "medications": [
+      "Sumatriptan (Triptan class)",
+      "Ibuprofen (NSAID)",
+      "Acetaminophen (Paracetamol)",
+      "Erenumab (CGRP inhibitor)"
+    ],
+    "treatments": [
+      "Resting in a dark, quiet room",
+      "Hydration"
+    ],
+    "precautions": [
+      "Keep a migraine diary to identify food, sleep, or environmental triggers",
+      "Maintain a regular sleep schedule",
+      "Stay hydrated"
+    ],
+    "specialist": "Neurologist",
+    "history": "Aretaeus of Cappadocia provided the first detailed description of one-sided headache (heterocrania) in the 2nd century AD. The discovery of triptans in the late 1980s targeted serotonin receptors specifically for migraine relief.",
+    "dosage_regimen": "Adult: Sumatriptan 50-100mg PO at migraine onset, repeat once after 2 hours if needed (max 200mg/day). Ibuprofen 400mg PO q6h PRN. Pediatric (age > 12): Sumatriptan 10mg nasal spray.",
+    "contraindications": "Ischemic coronary artery disease, vasospasm, uncontrolled hypertension, history of stroke/TIA, concurrent MAOI use.",
+    "pregnancy_category": "Category C (Sumatriptan should be used only if clearly indicated)."
+  },
+  {
+    "id": 10,
+    "name": "Clinical Depression",
+    "description": "A mental health disorder characterized by persistently depressed mood or loss of interest in activities, causing significant impairment in daily life.",
+    "symptoms": [
+      "feelings of sadness or hopelessness",
+      "loss of interest in hobbies",
+      "sleep disturbances",
+      "fatigue",
+      "changes in appetite",
+      "difficulty concentrating",
+      "suicidal thoughts"
+    ],
+    "medications": [
+      "Sertraline (SSRI)",
+      "Fluoxetine (SSRI)",
+      "Escitalopram",
+      "Duloxetine (SNRI)"
+    ],
+    "treatments": [
+      "Psychotherapy (Cognitive Behavioral Therapy - CBT)",
+      "Lifestyle adjustments"
+    ],
+    "precautions": [
+      "Stay connected with friends and family",
+      "Avoid self-isolation",
+      "Avoid alcohol and recreational drugs",
+      "Seek immediate helpline support if suicidal"
+    ],
+    "specialist": "Psychiatrist / Clinical Psychologist",
+    "history": "Julius Axelrod discovered the mechanisms of neurotransmitter reuptake and metabolism in 1961, laying the scientific foundation for the development of modern SSRI antidepressants. He received the Nobel Prize in 1970.",
+    "dosage_regimen": "Adult: Sertraline 50mg PO QD, titrate by 25-50mg increments weekly to max 200mg/day. Fluoxetine 20mg PO QD. Pediatric (OCD only): Sertraline 25mg PO QD.",
+    "contraindications": "Concurrent use of monoamine oxidase inhibitors (MAOIs), linezolid, pimozide, or within 14 days of stopping MAOIs (risk of Serotonin Syndrome).",
+    "pregnancy_category": "Category C (Assess risk of untreated depression; SSRIs at term can cause neonatal adaptation syndrome)."
+  },
+  {
+    "id": 11,
+    "name": "Myocardial Infarction (Heart Attack)",
+    "description": "A medical emergency that occurs when blood flow to the heart muscle is abruptly cut off, causing tissue damage, usually due to a blockage in coronary arteries.",
+    "symptoms": [
+      "crushing chest pain or pressure",
+      "pain radiating to arm, shoulder, back, jaw, or neck",
+      "shortness of breath",
+      "cold sweat",
+      "dizziness",
+      "nausea"
+    ],
+    "medications": [
+      "Aspirin (antiplatelet)",
+      "Nitroglycerin (vasodilator)",
+      "Clopidogrel",
+      "Tenecteplase (Thrombolytic / clot-buster)"
+    ],
+    "treatments": [
+      "EMERGENCY procedures: Angioplasty, stent placement, or coronary bypass surgery",
+      "Oxygen therapy"
+    ],
+    "precautions": [
+      "Call emergency services (911 / 108) immediately",
+      "Have the patient chew an Aspirin while waiting for help",
+      "Perform CPR if unconscious"
+    ],
+    "specialist": "Cardiologist / Emergency Medicine Specialist",
+    "history": "James B. Herrick first described coronary thrombosis (heart attack) in 1912. Werner Forssmann performed the first human cardiac catheterization on himself in 1929, leading to modern angioplasty. He shared the Nobel Prize in 1956.",
+    "dosage_regimen": "Adult: Aspirin 325mg non-enteric coated orally, chewed immediately. Nitroglycerin 0.4mg sublingually q5min PRN (max 3 doses). Clopidogrel 300-600mg loading dose PO. Pediatric: Not indicated.",
+    "contraindications": "Aspirin: Active GI bleed or severe aspirin hypersensitivity. Nitroglycerin: SBP < 90 mmHg, concurrent PDE-5 inhibitor use (sildenafil < 24h).",
+    "pregnancy_category": "Category C (Aspirin is Category D in the third trimester due to premature closure of ductus arteriosus)."
+  },
+  {
+    "id": 12,
+    "name": "Stroke (Cerebrovascular Accident)",
+    "description": "A medical emergency occurring when blood supply to part of the brain is interrupted or reduced, preventing brain tissue from getting oxygen and nutrients.",
+    "symptoms": [
+      "sudden numbness or weakness in face, arm, or leg (often one-sided)",
+      "difficulty speaking or understanding",
+      "confusion",
+      "sudden trouble seeing",
+      "loss of balance"
+    ],
+    "medications": [
+      "Alteplase (recombinant tPA - clot-dissolver)",
+      "Aspirin (secondary prevention)"
+    ],
+    "treatments": [
+      "Endovascular procedures",
+      "Surgical repair for hemorrhagic stroke"
+    ],
+    "precautions": [
+      "Act FAST: Face drooping, Arm weakness, Speech difficulty, Time to call emergency",
+      "Control blood pressure",
+      "Adopt a healthy diet"
+    ],
+    "specialist": "Neurologist / Emergency Medicine Specialist",
+    "history": "Thomas Willis described the arterial structure at the base of the brain (Circle of Willis) in 1664, elucidating brain circulation. The approval of recombinant tPA in 1996 revolutionized acute stroke treatment.",
+    "dosage_regimen": "Adult (Thrombolytic): Alteplase (tPA) 0.9mg/kg IV (max 90mg) over 60 mins (10% as bolus over 1 min). Secondary: Aspirin 81mg PO QD. Pediatric: Not indicated.",
+    "contraindications": "Active internal bleeding, recent head trauma/stroke (<3 months), plate count < 100,000, BP > 185/110 mmHg, INR > 1.7.",
+    "pregnancy_category": "Category C (Alteplase is used in acute stroke when life-saving benefit is clear)."
+  },
+  {
+    "id": 13,
+    "name": "Food Poisoning",
+    "description": "An illness caused by eating contaminated, spoiled, or toxic food, often due to bacteria like Salmonella, E. coli, or Listeria.",
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "watery or bloody diarrhea",
+      "abdominal cramps",
+      "fever",
+      "weakness"
+    ],
+    "medications": [
+      "Oral Rehydration Salts (ORS)",
+      "Ciprofloxacin (in severe confirmed bacterial cases)",
+      "Loperamide (anti-diarrheal - use with caution)"
+    ],
+    "treatments": [
+      "Fluid replacement",
+      "Rest"
+    ],
+    "precautions": [
+      "Wash hands, utensils, and food surfaces frequently",
+      "Separate raw foods from ready-to-eat foods",
+      "Cook foods to safe temperatures",
+      "Refrigerate leftovers promptly"
+    ],
+    "specialist": "Gastroenterologist / General Physician",
+    "history": "John Snow proved that cholera was spread through contaminated drinking water in London in 1854, establishing the field of epidemiology. Mary Mallon ('Typhoid Mary') was identified in 1907 as an asymptomatic carrier of Salmonella.",
+    "dosage_regimen": "Adult: ORS 1 packet in 1L clean water PO, sip continuously. Ciprofloxacin 500mg PO BID for 3 days (severe traveler's diarrhea). Pediatric: ORS dosed by volume (50-100 mL/kg over 4 hours).",
+    "contraindications": "Ciprofloxacin: History of tendonitis/tendon rupture, concurrent tizanidine use.",
+    "pregnancy_category": "Category A (ORS) / Category C (Ciprofloxacin: fluoroquinolones are generally avoided in pregnancy)."
+  },
+  {
+    "id": 14,
+    "name": "Dehydration",
+    "description": "A condition that occurs when the body loses more fluids and electrolytes than it takes in, disrupting normal metabolic functions.",
+    "symptoms": [
+      "extreme thirst",
+      "dry mouth",
+      "infrequent urination",
+      "dark-colored urine",
+      "dizziness",
+      "confusion",
+      "sunken eyes"
+    ],
+    "medications": [
+      "Oral Rehydration Salts (ORS)",
+      "Intravenous fluids (Normal Saline / Ringer's Lactate) in medical facility"
+    ],
+    "treatments": [
+      "Rehydration therapy"
+    ],
+    "precautions": [
+      "Drink plenty of fluids during hot weather and intense exercise",
+      "Increase fluid intake during bouts of vomiting or diarrhea",
+      "Avoid excessive caffeine"
+    ],
+    "specialist": "General Physician / Nephrologist",
+    "history": "Dilip Mahalanabis pioneered the widespread use of Oral Rehydration Therapy (ORT) in 1971 during the Bangladesh Liberation War, reducing cholera mortality from 30% to under 3%, saving millions of lives.",
+    "dosage_regimen": "Adult: ORS 1-2 liters PO over 4 hours. IV: Normal Saline (0.9% NaCl) 1-2 liters IV bolus as needed. Pediatric: ORS 50-100 mL/kg PO over 4 hours.",
+    "contraindications": "Intestinal obstruction (dynamic ileus), intractable vomiting preventing oral intake, severe shock requiring emergency IV fluid resus.",
+    "pregnancy_category": "Category A (ORS/NS are completely safe and indicated)."
+  },
+  {
+    "id": 15,
+    "name": "Kidney Stones (Nephrolithiasis)",
+    "description": "Hard deposits made of minerals and salts (most commonly calcium oxalate) that form inside your kidneys.",
+    "symptoms": [
+      "severe, sharp pain in the side and back, fluctuating in intensity",
+      "pain radiating to the lower abdomen and groin",
+      "painful urination",
+      "pink, red or brown urine",
+      "nausea"
+    ],
+    "medications": [
+      "Tamsulosin (Alpha-blocker to help pass stone)",
+      "Ketorolac (NSAID for pain control)",
+      "Acetaminophen"
+    ],
+    "treatments": [
+      "High fluid intake to flush the stone",
+      "Extracorporeal Shock Wave Lithotripsy (ESWL)",
+      "Ureteroscopy"
+    ],
+    "precautions": [
+      "Drink 2.5 to 3 liters of water daily",
+      "Reduce sodium intake",
+      "Limit oxalates in diet (spinach, nuts, chocolate)",
+      "Consume moderate calcium"
+    ],
+    "specialist": "Urologist / Nephrologist",
+    "history": "Evidence of kidney stones was found in Egyptian mummies dating back to 4000 BC. The first lithotripter for non-invasive shock wave stone fragmentation was introduced in 1980 by Dornier System.",
+    "dosage_regimen": "Adult: Tamsulosin 0.4mg PO QD for expulsion. Ketorolac 30mg IV/IM q6h PRN pain (max 120mg/day, limit 5 days). Pediatric: Dosed by specialist.",
+    "contraindications": "Tamsulosin: Severe orthostatic hypotension. Ketorolac: Renal impairment (CrCl < 30 mL/min), active peptic ulcer disease, bleeding risk.",
+    "pregnancy_category": "Category B (Tamsulosin) / Category C/D (Ketorolac: contraindicated in late pregnancy)."
+  },
+  {
+    "id": 16,
+    "name": "Iron Deficiency Anemia",
+    "description": "A common type of anemia in which blood lacks adequate healthy red blood cells due to insufficient iron, hindering oxygen transport.",
+    "symptoms": [
+      "extreme fatigue",
+      "pale skin",
+      "weakness",
+      "cold hands and feet",
+      "brittle nails",
+      "shortness of breath",
+      "headache",
+      "unusual cravings (pica)"
+    ],
+    "medications": [
+      "Ferrous Sulfate (Iron supplement)",
+      "Ascorbic Acid (Vitamin C - to enhance iron absorption)"
+    ],
+    "treatments": [
+      "Dietary changes (consuming red meat, leafy greens, legumes)"
+    ],
+    "precautions": [
+      "Do not take iron supplements with milk, tea, or coffee (which block absorption)",
+      "Treat underlying causes of chronic blood loss"
+    ],
+    "specialist": "Hematologist / General Physician",
+    "history": "Thomas Sydenham introduced iron filings in wine to treat chlorosis (iron deficiency) in the 17th century. George Whipple, George Minot, and William Murphy received the Nobel Prize in 1934 for discoveries regarding liver therapy for anemias.",
+    "dosage_regimen": "Adult: Ferrous Sulfate 325mg (65mg elemental iron) PO QD to TID, taken on empty stomach. Ascorbic Acid (Vit C) 250-500mg taken concurrently. Pediatric: 3-6 mg/kg/day elemental iron PO.",
+    "contraindications": "Hemochromatosis, hemosiderosis, active chronic hemolytic anemias (danger of systemic iron overload).",
+    "pregnancy_category": "Category A (Standard supplemental doses are safe and highly recommended)."
+  },
+  {
+    "id": 17,
+    "name": "Hepatitis (Viral)",
+    "description": "Inflammation of the liver caused by a viral infection (primarily Hepatitis A, B, C, D, or E), leading to liver damage.",
+    "symptoms": [
+      "jaundice (yellowing of skin and eyes)",
+      "dark urine",
+      "pale stools",
+      "fatigue",
+      "abdominal pain",
+      "loss of appetite"
+    ],
+    "medications": [
+      "Tenofovir (Hepatitis B antiviral)",
+      "Sofosbuvir/Velpatasvir (Hepatitis C antiviral)"
+    ],
+    "treatments": [
+      "Rest and supportive care",
+      "Liver transplant in end-stage cases"
+    ],
+    "precautions": [
+      "Get vaccinated against Hepatitis A and B",
+      "Avoid shared needles and unsafe injections",
+      "Practice safe intercourse",
+      "Avoid contaminated water/food"
+    ],
+    "specialist": "Hepatologist / Gastroenterologist",
+    "history": "Baruch Blumberg discovered the Hepatitis B virus antigen in 1965 and developed the first vaccine, receiving the Nobel Prize in 1976. Harvey Alter, Michael Houghton, and Charles Rice won the 2020 Nobel Prize for discovering Hepatitis C.",
+    "dosage_regimen": "Adult (Hep B): Tenofovir disoproxil 300mg PO QD. Adult (Hep C): Sofosbuvir 400mg + Velpatasvir 100mg PO QD for 12 weeks. Pediatric: Dosed by specialist.",
+    "contraindications": "Tenofovir: Renal impairment (CrCl < 30 mL/min requires dosing interval adjustments). Sofosbuvir: Severe renal failure.",
+    "pregnancy_category": "Category B (Antiviral regimens are safe under specialist supervision)."
+  },
+  {
+    "id": 18,
+    "name": "Gout",
+    "description": "A form of inflammatory arthritis characterized by sudden, severe attacks of pain, swelling, redness, and tenderness in one or more joints, often the big toe.",
+    "symptoms": [
+      "intense joint pain",
+      "lingering discomfort",
+      "inflammation and redness",
+      "limited range of motion in affected joint"
+    ],
+    "medications": [
+      "Allopurinol (Urate-lowering maintenance)",
+      "Colchicine (Acute attack relief)",
+      "Indomethacin (NSAID)",
+      "Febuxostat"
+    ],
+    "treatments": [
+      "Hydration",
+      "Dietary adjustments"
+    ],
+    "precautions": [
+      "Avoid foods high in purines (red meat, seafood, organ meats)",
+      "Limit alcohol, especially beer",
+      "Drink plenty of water",
+      "Maintain a healthy weight"
+    ],
+    "specialist": "Rheumatologist",
+    "history": "Gout was known historically as the 'disease of kings' due to its association with rich diets. Antonie van Leeuwenhoek first described the microscopic appearance of uric acid crystals from a gouty tophus in 1679.",
+    "dosage_regimen": "Adult (Acute): Colchicine 1.2mg PO stat, then 0.6mg PO 1 hour later (max 1.8mg total). Adult (Maintenance): Allopurinol 100mg PO QD, titrate to target uric acid < 6 mg/dL. Pediatric: Not indicated.",
+    "contraindications": "Allopurinol: HLA-B*5801 allele positivity (high risk of severe cutaneous reaction/SJS). Colchicine: Concomitant renal and hepatic failure.",
+    "pregnancy_category": "Category C (Avoid allopurinol/colchicine unless benefits clearly exceed potential risks)."
+  },
+  {
+    "id": 19,
+    "name": "Peptic Ulcer Disease",
+    "description": "Sores that develop on the inside lining of your stomach (gastric ulcers) and the upper part of your small intestine (duodenal ulcers).",
+    "symptoms": [
+      "burning stomach pain",
+      "bloating or feeling full",
+      "belching",
+      "intolerance to fatty foods",
+      "heartburn",
+      "nausea"
+    ],
+    "medications": [
+      "Omeprazole (Proton Pump Inhibitor)",
+      "Famotidine (H2 Blocker)",
+      "Amoxicillin & Clarithromycin (Antibiotic therapy for H. pylori)",
+      "Calcium Carbonate (Antacid)"
+    ],
+    "treatments": [
+      "Acid suppression therapy"
+    ],
+    "precautions": [
+      "Avoid NSAIDs (Aspirin, Ibuprofen) which can irritate stomach lining",
+      "Manage stress",
+      "Avoid smoking, alcohol, and spicy foods"
+    ],
+    "specialist": "Gastroenterologist",
+    "history": "Barry Marshall and Robin Warren discovered that Helicobacter pylori bacteria cause peptic ulcers, challenging decades of medical belief that stress and acid were the sole causes. They received the Nobel Prize in 2005.",
+    "dosage_regimen": "Adult (H. pylori triple therapy): Omeprazole 20mg PO BID + Amoxicillin 1g PO BID + Clarithromycin 500mg PO BID for 14 days. Pediatric: Not indicated.",
+    "contraindications": "Known hypersensitivity to beta-lactams (Amoxicillin) or macrolides (Clarithromycin). QT interval prolongation (Clarithromycin).",
+    "pregnancy_category": "Category C (Omeprazole/Clarithromycin) / Category B (Amoxicillin)."
+  },
+  {
+    "id": 20,
+    "name": "Meningitis",
+    "description": "An inflammation of the fluid and membranes (meninges) surrounding your brain and spinal cord, typically caused by an infection.",
+    "symptoms": [
+      "sudden high fever",
+      "stiff neck",
+      "severe headache that seems different from normal",
+      "confusion or difficulty concentrating",
+      "seizures",
+      "sensitivity to light"
+    ],
+    "medications": [
+      "Ceftriaxone (Intravenous antibiotic)",
+      "Dexamethasone (Corticosteroid)",
+      "Acyclovir (Antiviral)",
+      "Fluconazole (Antifungal)"
+    ],
+    "treatments": [
+      "Immediate hospitalization and supportive care"
+    ],
+    "precautions": [
+      "Vaccination (Meningococcal, Hib, Pneumococcal)",
+      "Wash hands frequently",
+      "Cover your mouth when coughing",
+      "Seek emergency care immediately"
+    ],
+    "specialist": "Neurologist / Infectious Disease Specialist",
+    "history": "Gaspard Vieusseux first described an outbreak of meningococcal meningitis in Geneva in 1805. Anton Weichselbaum identified the meningococcus bacterium (Neisseria meningitidis) in 1887.",
+    "dosage_regimen": "Adult: Ceftriaxone 2g IV q12h + Dexamethasone 10mg IV q6h. Pediatric: Ceftriaxone 100mg/kg/day IV divided q12h.",
+    "contraindications": "Ceftriaxone: Severe history of cephalosporin allergy. Dexamethasone: Active systemic fungal infections.",
+    "pregnancy_category": "Category B (Ceftriaxone) / Category C (Dexamethasone)."
+  }
+]

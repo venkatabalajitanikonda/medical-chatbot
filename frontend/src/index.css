@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+  
+  --color-brand-50: #f3e8ff;
+  --color-brand-100: #e9d5ff;
+  --color-brand-200: #d8b4fe;
+  --color-brand-500: #a855f7;
+  --color-brand-600: #9333ea;
+  --color-brand-700: #7e22ce;
+  
+  --color-medical: #06b6d4;
+  --color-programming: #10b981;
+  --color-education: #f59e0b;
+  --color-general: #8b5cf6;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: #0c0d12;
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0e0f14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e202b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2e3244;
+}
+
+/* Glassmorphism utility classes */
+.glass-panel {
+  background: rgba(15, 17, 24, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.glass-card {
+  background: rgba(22, 25, 36, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.glass-input {
+  background: rgba(8, 9, 14, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-input:focus {
+  border-color: rgba(168, 85, 247, 0.6);
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+  outline: none;
+}
+
+/* Voice recording pulse animation */
+@keyframes voice-pulse-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 12px rgba(239, 68, 68, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
+
+.recording-pulse {
+  animation: voice-pulse-ring 1.6s cubic-bezier(0.25, 0, 0, 1) infinite;
+}
+
+/* Shimmer skeleton effect */
+@keyframes shimmer-effect {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #131520 25%, #222538 50%, #131520 75%);
+  background-size: 200% 100%;
+  animation: shimmer-effect 1.8s infinite linear;
+}
+
+/* Fade in elements */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Print Stylesheet for Professional Rx Output */
+@media print {
+  /* Hide all elements on the page by default */
+  html, body, #root, #root > * {
+    background: white !important;
+    color: black !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  
+  /* Hide screen elements */
+  nav, sidebar, aside, button, footer, .Sidebar, .no-print {
+    display: none !important;
+    height: 0 !important;
+    width: 0 !important;
+    overflow: hidden !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+  }
+
+  /* Show only the print container */
+  #prescription-print-area {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 15mm;
+    background: white !important;
+    color: black !important;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif !important;
+    box-sizing: border-box;
+  }
+  
+  #prescription-print-area * {
+    visibility: visible !important;
+    color: black !important;
+    background: transparent !important;
+  }
+
+  /* Optimize for page breaks */
+  .page-break-avoid {
+    page-break-inside: avoid;
+  }
+}
+
+/* Hide print container on screen */
+@media screen {
+  #prescription-print-area {
+    display: none !important;
+  }
+}
